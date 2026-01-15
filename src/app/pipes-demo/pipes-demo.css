@@ -1,0 +1,38 @@
+.top-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: #cce0ff;
+  border-left: 5px solid #3399ff;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.bottom-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.reactive-logs-card {
+  background-color: #cce0ff;
+  border-left: 5px solid #3399ff;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.reactive-logs {
+  background-color: #99ccff;
+  padding: 10px;
+  border-radius: 5px;
+  max-height: 200px;
+  overflow-y: auto;
+  font-family: monospace;
+  color: #00264d;
+}

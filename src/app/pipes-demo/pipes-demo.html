@@ -1,0 +1,79 @@
+<div class="top-grid">
+  <!-- Date Pipes -->
+  <div class="card">
+    <h3>Date Pipes</h3>
+    <p>Today's date: {{ presentDate }}</p>
+    <p>Short Date: {{ presentDate | date:'shortDate' }}</p>
+    <p>Full Date: {{ presentDate | date:'fullDate' }}</p>
+    <p>Formatted: {{ presentDate | date:'MM/dd/yyyy' }}</p>
+    <p>Hours & Minutes: {{ presentDate | date:'hh:mm' }}</p>
+    <p>Uppercase: {{ presentDate | date:'fullDate' | uppercase }}</p>
+    <p>Lowercase: {{ presentDate | date:'medium' | lowercase }}</p>
+  </div>
+
+  <!-- Time Async Pipe -->
+  <div class="card">
+    <h3>Seconds Changing (Async Pipe)</h3>
+    <div>{{ time$ | async | date:'mediumTime' }}</div>
+  </div>
+
+  <!-- Currency Pipe -->
+  <div class="card">
+    <h3>Currency Pipe</h3>
+    <p>Default: {{ price | currency }}</p>
+    <p>Indian Rupee: {{ price | currency:'INR' }}</p>
+  </div>
+
+  <!-- Slice Pipe -->
+  <div class="card">
+    <h3>Slice Pipe</h3>
+    <p>Start index (2 to end): {{ fruits | slice:2 }}</p>
+    <p>Start and end index (1 to 4): {{ fruits | slice:1:4 }}</p>
+    <p>Negative index (-2 to end): {{ fruits | slice:-2 }}</p>
+    <p>Negative start and end (-4 to -2): {{ fruits | slice:-4:-2 }}</p>
+  </div>
+
+  <!-- Decimal Pipe -->
+  <div class="card">
+    <h3>Decimal Pipe</h3>
+    <p>{{ decimalNum1 | number }}</p>
+    <p>{{ decimalNum2 | number:'2.1-4' }}</p>
+  </div>
+
+  <!-- JSON Pipe -->
+  <div class="card">
+    <h3>JSON Pipe</h3>
+    <p>{{ person | json }}</p>
+  </div>
+
+  <!-- TitleCase Pipe -->
+  <div class="card">
+    <h3>TitleCase Pipe</h3>
+    <p>{{ titleText | titlecase }}</p>
+  </div>
+
+  <!-- I18nPlural Pipe -->
+  <div class="card">
+    <h3>I18nPlural Pipe</h3>
+    <p>{{ messages | i18nPlural:{ '=0':'No new messages', '=1':'1 new message', 'other':'# new messages' } }}</p>
+  </div>
+</div>
+
+<!-- Bottom: Reactive Logs + KeyValuePipe -->
+<div class="bottom-cards">
+  <!-- Reactive Programming Logs -->
+  <div class="reactive-logs-card">
+    <h3>Reactive Programming Logs</h3>
+    <div class="reactive-logs">
+      <div *ngFor="let log of reactiveLogs">{{ log }}</div>
+    </div>
+  </div>
+
+  <!-- KeyValuePipe Card -->
+  <div class="card">
+    <h3>Project Info</h3>
+    <div *ngFor="let item of keyValueDescription | keyvalue">
+      <strong>{{ item.key }}:</strong> {{ item.value }}
+    </div>
+  </div>
+</div>
